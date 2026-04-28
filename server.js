@@ -11,6 +11,9 @@ app.use(cors());
 app.use(express.json()); // Permite recibir JSON del frontend
 
 // Rutas
+app.get('/', (req, res) => {
+  res.send('El Asesor Backend está funcionando correctamente 🚀');
+});
 app.use('/api/chat', chatRoutes);
 
 // Conexión a MongoDB y Arranque del Servidor
